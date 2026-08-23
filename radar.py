@@ -70,8 +70,8 @@ def build_message(keyword, items):
     lines = ["【新聞雷達】「" + keyword + "」有 " + str(len(picked)) + " 則新消息"]
     # 遍歷選出的新聞項目
     for item in picked:
-        # 將每條新聞的標題格式化後加入訊息行清單
-        lines.append("・" + item["title"])
+        # 將每條新聞的標題與連結網址格式化後加入訊息行清單
+        lines.append("・" + item["title"] + "\n  " + item["link"])
     # 使用換行符號將所有訊息行連接成完整訊息字串並回傳
     return "\n".join(lines)
 
